@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jeffgurd888.github.io/feral-uap-repo/sitemap.xml
